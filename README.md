@@ -2,6 +2,8 @@
 
 Eye gaze games for children who are learning to use a computer with their eyes. Windows app.
 
+**Download page:** https://manelabinyamin.github.io/lion-eyes-download/
+
 **Download:** [Lion-Eyes-Setup.exe](https://github.com/manelabinyamin/lion-eyes-download/releases/latest/download/Lion-Eyes-Setup.exe)
 
 1. Run the installer. Windows may show "Windows protected your PC" once: choose *More info* → *Run anyway*.

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lion Eyes: download for Windows</title>
+<meta name="description" content="Lion Eyes: joyful eye gaze games for children with complex needs. Download the Windows app.">
+<meta property="og:title" content="Lion Eyes: download for Windows">
+<meta property="og:description" content="Joyful eye gaze games for children with complex needs, from a first look to a real choice.">
+<meta property="og:image" content="https://manelabinyamin.github.io/lion-eyes-download/assets/happy-band.jpg">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:400 800;font-display:swap;src:url(assets/fonts/baloo2-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Baloo 2";font-weight:400 800;font-display:swap;src:url(assets/fonts/fredoka-hebrew.woff2) format("woff2");unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:"Nunito";font-weight:200 1000;font-display:swap;src:url(assets/fonts/nunito-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Nunito";font-weight:200 1000;font-display:swap;src:url(assets/fonts/rubik-hebrew.woff2) format("woff2");unicode-range:U+0590-05FF,U+FB1D-FB4F}
+:root{--night:#1d1a4a;--night2:#2a2563;--ink:#24204d;--soft:#5d5884;--amber:#f5a524;--amber2:#ffc83d;--mist:#f4f2fb;--honey:#fff5df;--line:#e4e0f3;--green:#24a35a;
+  --display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;--body:"Nunito","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 var(--body)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance}
+
+/* top */
+.hero{background:var(--night);color:#fff;padding:18px 0 0;overflow:hidden}
+.bar{display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font:800 22px var(--display);text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:11px}
+.lang{margin-inline-start:auto;display:flex;gap:6px}
+.lang button{font:700 14px var(--body);color:#fff;background:transparent;border:1.5px solid #5b55a0;border-radius:999px;padding:5px 13px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--amber2);border-color:var(--amber2);color:var(--night)}
+.lang button:focus-visible,.btn:focus-visible{outline:3px solid var(--amber2);outline-offset:3px}
+.top{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:44px 0 56px}
+.top h1{font-size:clamp(34px,5vw,54px);font-weight:800}
+.top h1 span{color:var(--amber2)}
+.lead{color:#d9d6f5;font-size:19px;margin:16px 0 26px;max-width:34em}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--amber2);color:var(--night);text-decoration:none;font:800 21px var(--display);padding:14px 28px 14px 22px;border-radius:16px;box-shadow:0 8px 0 #c98a10;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 6px 0 #c98a10}
+.btn:active{transform:translateY(6px);box-shadow:0 2px 0 #c98a10}
+.btn svg{width:28px;height:28px;flex:none}
+.meta{color:#b9b5e6;font-size:15px;margin-top:16px}
+.pic{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);transform:rotate(1.5deg)}
+[dir=rtl] .pic{transform:rotate(-1.5deg)}
+
+/* sections */
+section{padding:56px 0}
+.eyebrow{font:800 13px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+[dir=rtl] .eyebrow{letter-spacing:0}
+h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;margin-bottom:26px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:var(--mist);border-radius:18px;padding:22px 22px 24px}
+.step h3{font-size:22px;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.step h3::before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--night);color:var(--amber2);display:grid;place-items:center;font-size:20px}
+.step p{margin:0;color:var(--soft)}
+.warn{margin-top:14px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;color:var(--ink)}
+.warn>b{display:block;margin-bottom:4px}
+.warn bdi{white-space:nowrap}
+.warn ol{margin:4px 0 0;padding-inline-start:20px}
+code{font:700 15px ui-monospace,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.alt{background:var(--honey)}
+.games{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.games figure{margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 0 var(--line)}
+.games img{aspect-ratio:1100/566;object-fit:cover;width:100%}
+.games figcaption{padding:10px 14px 12px;font-size:15px;color:var(--soft)}
+.games figcaption b{display:block;color:var(--ink);font:800 18px var(--display)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.faq details{border-bottom:1.5px solid var(--line);padding:14px 0}
+.faq summary{font:800 19px var(--display);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--amber);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:8px 0 0;color:var(--soft)}
+.end{background:var(--night);color:#fff;text-align:center}
+.end h2{margin-bottom:22px}
+footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;text-align:center}
+
+@media (max-width:860px){
+  .top{grid-template-columns:1fr;gap:30px;padding:32px 0 44px}
+  .steps,.two{grid-template-columns:1fr}
+  .games{grid-template-columns:1fr 1fr}
+}
+@media (max-width:460px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .btn{font-size:19px;padding:13px 20px 13px 16px;width:100%;justify-content:center}
+  .games{grid-template-columns:1fr}
+  .brand span{display:none}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="./"><img src="assets/icon.png" alt=""><span data-t="name">Lion Eyes</span></a>
+      <div class="lang"><button type="button" id="b-en" aria-pressed="true">English</button><button type="button" id="b-he" aria-pressed="false">עברית</button></div>
+    </div>
+    <div class="top">
+      <div>
+        <h1 data-t="h1">Every child who can move their eyes deserves to say: <span>I made that happen.</span></h1>
+        <p class="lead" data-t="lead">Joyful eye gaze games for children with cerebral palsy, Rett syndrome, CVI and other complex needs. From a first look to a real choice, with the people who love them beside them.</p>
+        <a class="btn dl" href="https://github.com/manelabinyamin/lion-eyes-download/releases/latest/download/Lion-Eyes-Setup.exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-t="btn">Download for Windows</span>
+        </a>
+        <p class="meta" id="meta" data-t="meta">Windows 10 or 11 · about 175 MB · free updates</p>
+      </div>
+      <div class="pic"><img src="assets/happy-band.jpg" width="1100" height="566" alt=""></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="eyebrow" data-t="e1">Getting started</div>
+      <h2 data-t="h2a">Three steps to the first game</h2>
+      <div class="steps">
+        <div class="step">
+          <h3 data-t="s1">Download and install</h3>
+          <p data-t="s1p">Press the download button and open the file when it finishes.</p>
+          <div class="warn"><b data-t="w1">Windows may say "Windows protected your PC".</b><span data-t="w2">This is normal for a new program from a small publisher. To continue:</span>
+            <ol><li data-t="w3">Press <b>More info</b>.</li><li data-t="w4">Press <b>Run anyway</b>.</li></ol></div>
+        </div>
+        <div class="step">
+          <h3 data-t="s2">Activate</h3>
+          <p data-t="s2p">Enter the activation code you received (it looks like <code>LION-XXXX-XXXX</code>). The computer needs the internet only for this step.</p>
+        </div>
+        <div class="step">
+          <h3 data-t="s3">Play with the eyes</h3>
+          <p data-t="s3p">Set the eye tracker to move the mouse pointer (mouse mode), choose a game and press Play. Nothing needs to be clicked: looking is enough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="eyebrow" data-t="e2">Inside the app</div>
+      <h2 data-t="h2b">More than 45 games, from a first look to a real choice</h2>
+      <div class="games">
+        <figure><img src="assets/aurora-paint.jpg" alt="" width="1100" height="566"><figcaption><b data-t="g1">Notice</b><span data-t="g1p">Wherever the eyes go, something beautiful happens.</span></figcaption></figure>
+        <figure><img src="assets/farm-day.jpg" alt="" width="1100" height="566"><figcaption><b data-t="g2">Make it happen</b><span data-t="g2p">Look at an animal and it wakes up.</span></figcaption></figure>
+        <figure><img src="assets/firefly-friend.jpg" alt="" width="1100" height="566"><figcaption><b data-t="g3">Aim and follow</b><span data-t="g3p">Find, hold, follow and carry with the eyes.</span></figcaption></figure>
+        <figure><img src="assets/i-choose.jpg" alt="" width="1100" height="566"><figcaption><b data-t="g4">Choose</b><span data-t="g4p">Make a real choice, and see it honoured.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow" data-t="e3">What you get</div>
+        <h2 data-t="h2c">Made for home and school</h2>
+        <ul class="list">
+          <li data-t="f1">Sound and a warm voice answer every look</li>
+          <li data-t="f2">A talk button in every game: More, Break, Finished, Different, Help</li>
+          <li data-t="f3">Settings for each child: size, look time and how the child sees</li>
+          <li data-t="f4">A Smart Coach that keeps play mostly easy</li>
+          <li data-t="f5">The family's own photos and recorded voices</li>
+          <li data-t="f6">Progress reports for therapists and teachers</li>
+          <li data-t="f7">English and Hebrew so far, with more languages to come</li>
+          <li data-t="f8">Runs locally: photos and recordings stay on the computer</li>
+        </ul>
+      </div>
+      <div class="faq">
+        <div class="eyebrow" data-t="e4">Questions</div>
+        <h2 data-t="h2d">Good to know</h2>
+        <details><summary data-t="q1">What do I need?</summary><p data-t="a1">A Windows 10 or 11 computer and an eye tracker that can move the mouse pointer (for example Tobii). Adults can use a mouse or the touch screen.</p></details>
+        <details><summary data-t="q2">Does it need the internet?</summary><p data-t="a2">Only to activate and to get updates. The games themselves run locally on the computer.</p></details>
+        <details><summary data-t="q3">How do updates work?</summary><p data-t="a3">When the computer is online, the app downloads new versions by itself and installs them when it closes. Settings, photos and recordings are kept.</p></details>
+        <details><summary data-t="q4">Can I start it from Grid 3?</summary><p data-t="a4">Yes. In Grid 3, use Start program and choose Lion Eyes. The installer also puts an icon picture in your Pictures folder for the cell.</p></details>
+        <details><summary data-t="q5">The download did not start</summary><p data-t="a5">Some browsers ask before keeping a program file. Look for the download at the top or bottom of the browser and choose Keep.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2 data-t="h2e">Ready for the first look?</h2>
+      <a class="btn dl" href="https://github.com/manelabinyamin/lion-eyes-download/releases/latest/download/Lion-Eyes-Setup.exe">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-t="btn">Download for Windows</span>
+      </a>
+    </div>
+  </section>
+</main>
+<footer><span data-t="foot">Lion Eyes was made by the Manela family for our son Lavi, and for every child like him.</span></footer>
+
+<script>
+(function () {
+  var HE = {
+    name: 'עיני אריה',
+    h1: 'לכל ילד וילדה שיכולים להזיז את העיניים מגיע לומר: <span>אני גרמתי לזה לקרות.</span>',
+    lead: 'משחקי מבט שמחים לילדים עם שיתוק מוחין, תסמונת רט, לקות ראייה מוחית (CVI) וצרכים מורכבים אחרים. מהמבט הראשון ועד בחירה אמיתית, לצד האנשים שאוהבים אותם.',
+    btn: 'הורדה ל-Windows',
+    meta: 'Windows 10 או 11 · כ-175MB · עדכונים בחינם',
+    e1: 'מתחילים', h2a: 'שלושה צעדים למשחק הראשון',
+    s1: 'מורידים ומתקינים', s1p: 'לוחצים על כפתור ההורדה ופותחים את הקובץ כשההורדה מסתיימת.',
+    w1: 'ייתכן שתופיע ההודעה <bdi dir="ltr">"Windows protected your PC"</bdi>.', w2: 'זה רגיל לתוכנה חדשה של מפרסם קטן. כדי להמשיך:',
+    w3: 'לוחצים על <b><bdi dir="ltr">More info</bdi></b> (מידע נוסף).', w4: 'לוחצים על <b><bdi dir="ltr">Run anyway</bdi></b> (הפעל בכל זאת).',
+    s2: 'מפעילים', s2p: 'מקלידים את קוד ההפעלה שקיבלתם (הוא נראה כך: <code dir="ltr">LION-XXXX-XXXX</code>). רק בשלב הזה המחשב צריך אינטרנט.',
+    s3: 'משחקים בעיניים', s3p: 'מגדירים את עוקב המבט להזיז את סמן העכבר (מצב עכבר), בוחרים משחק ולוחצים "שחק". לא צריך ללחוץ על כלום: מספיק להביט.',
+    e2: 'מה יש באפליקציה', h2b: 'יותר מ-45 משחקים, מהמבט הראשון ועד בחירה אמיתית',
+    g1: 'שמים לב', g1p: 'לאן שהעיניים הולכות, קורה משהו יפה.',
+    g2: 'גורמים לדברים לקרות', g2p: 'מביטים בחיה, והיא מתעוררת.',
+    g3: 'מכוונים ועוקבים', g3p: 'מוצאים, מחזיקים מבט, עוקבים ומובילים בעיניים.',
+    g4: 'בוחרים', g4p: 'בוחרים באמת, ומקבלים את מה שבחרו.',
+    e3: 'מה מקבלים', h2c: 'בשביל הבית ובית הספר',
+    f1: 'צליל וקול חם עונים לכל מבט', f2: 'כפתור דיבור בכל משחק: עוד, הפסקה, סיימתי, משהו אחר, עזרה',
+    f3: 'הגדרות לכל ילד: גודל, זמן הבטה ואיך הילד רואה', f4: 'מאמן חכם ששומר על משחק קל ברובו',
+    f5: 'תמונות וקולות מוקלטים של המשפחה', f6: 'דוחות התקדמות למטפלים ולצוות החינוכי',
+    f7: 'כרגע בעברית ובאנגלית, ושפות נוספות בדרך', f8: 'פועל באופן מקומי: התמונות וההקלטות נשארות במחשב',
+    e4: 'שאלות', h2d: 'טוב לדעת',
+    q1: 'מה צריך?', a1: 'מחשב עם Windows 10 או 11 ועוקב מבט שיכול להזיז את סמן העכבר (למשל Tobii). המבוגרים יכולים להשתמש בעכבר או במסך המגע.',
+    q2: 'צריך אינטרנט?', a2: 'רק להפעלה ולעדכונים. המשחקים עצמם פועלים באופן מקומי על המחשב.',
+    q3: 'איך מתעדכנים?', a3: 'כשהמחשב מחובר לאינטרנט, האפליקציה מורידה גרסאות חדשות בעצמה ומתקינה אותן כשהיא נסגרת. ההגדרות, התמונות וההקלטות נשמרות.',
+    q4: 'אפשר להפעיל מ-Grid 3?', a4: 'כן. ב-Grid 3 בוחרים "הפעל תוכנה" ואת עיני אריה. ההתקנה גם שמה תמונת סמל בתיקיית התמונות, בשביל התא.',
+    q5: 'ההורדה לא התחילה', a5: 'יש דפדפנים ששואלים לפני ששומרים קובץ תוכנה. מחפשים את ההורדה בראש הדפדפן או בתחתיתו ובוחרים "שמור".',
+    h2e: 'מוכנים למבט הראשון?',
+    foot: 'את עיני אריה יצרה משפחת מנלה בשביל בננו לביא, ובשביל כל ילד כמוהו.'
+  };
+  var EN = {}, nodes = document.querySelectorAll('[data-t]');
+  nodes.forEach(function (n) { EN[n.dataset.t] = n.innerHTML; });
+  var title = { en: 'Lion Eyes: download for Windows', he: 'עיני אריה: הורדה ל-Windows' };
+  var ver = null;
+  function meta(lang) {
+    var m = document.getElementById('meta'); if (!ver) return;
+    m.textContent = lang === 'he' ? 'גרסה ' + ver.v + ' · Windows 10 או 11 · כ-' + ver.mb + 'MB · עדכונים בחינם'
+                                  : 'Version ' + ver.v + ' · Windows 10 or 11 · about ' + ver.mb + ' MB · free updates';
+  }
+  function set(lang) {
+    var he = lang === 'he', T = he ? HE : EN;
+    document.documentElement.lang = lang; document.documentElement.dir = he ? 'rtl' : 'ltr'; document.title = title[lang];
+    nodes.forEach(function (n) { if (T[n.dataset.t] != null) n.innerHTML = T[n.dataset.t]; });
+    document.getElementById('b-en').setAttribute('aria-pressed', !he); document.getElementById('b-he').setAttribute('aria-pressed', he);
+    meta(lang);
+    try { localStorage.setItem('lionEyes.lang', lang); } catch (e) {}
+  }
+  var start = 'en';
+  try { start = localStorage.getItem('lionEyes.lang') || ''; } catch (e) {}
+  if (!start) start = /^(he|iw)\b/i.test(navigator.language || '') ? 'he' : 'en';
+  if (/[?&]l=he\b/.test(location.search)) start = 'he'; else if (/[?&]l=en\b/.test(location.search)) start = 'en';
+  document.getElementById('b-en').onclick = function () { set('en'); };
+  document.getElementById('b-he').onclick = function () { set('he'); };
+  set(start);
+  // the newest version and its size, from the release itself (the page still works without it)
+  if (window.fetch) fetch('https://api.github.com/repos/manelabinyamin/lion-eyes-download/releases/latest').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    if (!j) return; var a = (j.assets || []).filter(function (x) { return x.name === 'Lion-Eyes-Setup.exe'; })[0];
+    ver = { v: String(j.tag_name || '').replace(/^v/, ''), mb: a ? Math.round(a.size / 1e6) : 175 };
+    if (ver.v) meta(document.documentElement.lang);
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
