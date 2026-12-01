@@ -42,6 +42,9 @@ h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance}
 .btn:active{transform:translateY(6px);box-shadow:0 2px 0 #c98a10}
 .btn svg{width:28px;height:28px;flex:none}
 .meta{color:#b9b5e6;font-size:15px;margin-top:16px}
+.beta{display:none;margin:0 0 22px;background:#2a2563;border:2px solid var(--amber2);border-radius:14px;padding:12px 16px;color:#fff;font-size:16px;max-width:34em}
+.beta b{display:inline-block;background:var(--amber2);color:var(--night);font:800 14px var(--body);border-radius:999px;padding:2px 11px;margin-inline-end:8px;vertical-align:1px}
+.is-beta .beta{display:block}
 .pic{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);transform:rotate(1.5deg)}
 [dir=rtl] .pic{transform:rotate(-1.5deg)}
 
@@ -105,6 +108,7 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
       <div>
         <h1 data-t="h1">Every child who can move their eyes deserves to say: <span>I made that happen.</span></h1>
         <p class="lead" data-t="lead">Joyful eye gaze games for children with cerebral palsy, Rett syndrome, CVI and other complex needs. From a first look to a real choice, with the people who love them beside them.</p>
+        <p class="beta"><b data-t="bb">Beta</b><span data-t="bt">This is the beta: a test version of Lion Eyes, before everyone else. It works with a beta activation code, and it updates to new beta versions by itself.</span></p>
         <a class="btn dl" href="https://github.com/manelabinyamin/lion-eyes-download/releases/latest/download/Lion-Eyes-Setup.exe">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span data-t="btn">Download for Windows</span>
@@ -199,7 +203,9 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
     name: 'עיני אריה',
     h1: 'לכל ילד וילדה שיכולים להזיז את העיניים מגיע לומר: <span>אני גרמתי לזה לקרות.</span>',
     lead: 'משחקי מבט שמחים לילדים עם שיתוק מוחין, תסמונת רט, לקות ראייה מוחית (CVI) וצרכים מורכבים אחרים. מהמבט הראשון ועד בחירה אמיתית, לצד האנשים שאוהבים אותם.',
-    btn: 'הורדה ל-Windows',
+    btn: 'הורדה ל-Windows', btnB: 'הורדת גרסת הבטא ל-Windows',
+    bb: 'בטא', bt: 'זו גרסת הבטא: גרסת ניסיון של עיני אריה, לפני כולם. היא עובדת עם קוד הפעלה של בטא, ומתעדכנת לגרסאות בטא חדשות מעצמה.',
+    s2pB: 'מקלידים את קוד ההפעלה עם גישה לבטא שקיבלתם (הוא נראה כך: <code dir="ltr">LION-XXXX-XXXX</code>). רק בשלב הזה המחשב צריך אינטרנט.',
     meta: 'Windows 10 או 11 · כ-175MB · עדכונים בחינם',
     e1: 'מתחילים', h2a: 'שלושה צעדים למשחק הראשון',
     s1: 'מורידים ומתקינים', s1p: 'לוחצים על כפתור ההורדה ופותחים את הקובץ כשההורדה מסתיימת.',
@@ -228,12 +234,24 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
   };
   var EN = {}, nodes = document.querySelectorAll('[data-t]');
   nodes.forEach(function (n) { EN[n.dataset.t] = n.innerHTML; });
-  var title = { en: 'Lion Eyes: download for Windows', he: 'עיני אריה: הורדה ל-Windows' };
+  EN.btnB = 'Download the beta for Windows';
+  EN.s2pB = 'Enter the activation code with beta access you received (it looks like <code>LION-XXXX-XXXX</code>). The computer needs the internet only for this step.';
+  // ?beta: the same page for the beta version (beta installer, beta note, beta version number)
+  var BETA = /[?&]beta\b/.test(location.search);
+  if (BETA) {
+    document.documentElement.classList.add('is-beta');
+    document.querySelectorAll('a.dl').forEach(function (a) { a.href = 'https://github.com/manelabinyamin/lion-eyes-download/releases/download/beta/Lion-Eyes-Setup-beta.exe'; });
+    document.querySelectorAll('[data-t="btn"]').forEach(function (n) { n.dataset.t = 'btnB'; });
+    document.querySelectorAll('[data-t="s2p"]').forEach(function (n) { n.dataset.t = 's2pB'; });
+    document.querySelectorAll('a.brand').forEach(function (a) { a.href = './?beta'; });
+  }
+  var title = BETA ? { en: 'Lion Eyes beta: download for Windows', he: 'עיני אריה בטא: הורדה ל-Windows' } : { en: 'Lion Eyes: download for Windows', he: 'עיני אריה: הורדה ל-Windows' };
   var ver = null;
   function meta(lang) {
     var m = document.getElementById('meta'); if (!ver) return;
-    m.textContent = lang === 'he' ? 'גרסה ' + ver.v + ' · Windows 10 או 11 · כ-' + ver.mb + 'MB · עדכונים בחינם'
-                                  : 'Version ' + ver.v + ' · Windows 10 or 11 · about ' + ver.mb + ' MB · free updates';
+    var v = '<bdi dir="ltr">' + String(ver.v).replace(/[^0-9A-Za-z.\-]/g, '') + '</bdi>';
+    m.innerHTML = lang === 'he' ? 'גרסה ' + v + ' · <bdi dir="ltr">Windows 10</bdi> או 11 · כ-' + ver.mb + 'MB · עדכונים בחינם'
+                                  : 'Version ' + v + ' · Windows 10 or 11 · about ' + ver.mb + ' MB · free updates';
   }
   function set(lang) {
     var he = lang === 'he', T = he ? HE : EN;
@@ -251,9 +269,9 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
   document.getElementById('b-he').onclick = function () { set('he'); };
   set(start);
   // the newest version and its size, from the release itself (the page still works without it)
-  if (window.fetch) fetch('https://api.github.com/repos/manelabinyamin/lion-eyes-download/releases/latest').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-    if (!j) return; var a = (j.assets || []).filter(function (x) { return x.name === 'Lion-Eyes-Setup.exe'; })[0];
-    ver = { v: String(j.tag_name || '').replace(/^v/, ''), mb: a ? Math.round(a.size / 1e6) : 175 };
+  if (window.fetch) fetch('https://api.github.com/repos/manelabinyamin/lion-eyes-download/releases/' + (BETA ? 'tags/beta' : 'latest')).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    if (!j) return; var a = (j.assets || []).filter(function (x) { return x.name === (BETA ? 'Lion-Eyes-Setup-beta.exe' : 'Lion-Eyes-Setup.exe'); })[0];
+    ver = { v: BETA ? String(j.name || '').replace(/^Lion Eyes /, '').replace(/ \(beta\)$/, '') : String(j.tag_name || '').replace(/^v/, ''), mb: a ? Math.round(a.size / 1e6) : 175 };
     if (ver.v) meta(document.documentElement.lang);
   }).catch(function () {});
 })();
