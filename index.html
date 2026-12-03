@@ -80,6 +80,16 @@ code{font:700 15px ui-monospace,Consolas,monospace;background:#fff;border:1px so
 .faq summary::after{content:"+";color:var(--amber);font-size:24px;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq p{margin:8px 0 0;color:var(--soft)}
+.film{background:var(--night2);color:#fff;padding:48px 0 56px}
+.film h2{margin-bottom:8px}.film .sub{color:#d9d6f5;margin:0 0 22px;max-width:40em}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px;background:#000;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.mani{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center}
+.mani .cover{display:block;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px rgba(36,32,77,.22);transform:rotate(-2deg);transition:transform .15s}
+[dir=rtl] .mani .cover{transform:rotate(2deg)}
+.mani .cover:hover{transform:rotate(0)}
+.mani p{color:var(--soft);margin:0 0 20px;max-width:38em}
+.mani .btn{font-size:19px;padding:12px 24px 12px 18px}
+.mani .other{display:inline-block;margin-inline-start:16px;margin-top:12px;font-weight:700;color:var(--soft)}
 .end{background:var(--night);color:#fff;text-align:center}
 .end h2{margin-bottom:22px}
 footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;text-align:center}
@@ -88,6 +98,7 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
   .top{grid-template-columns:1fr;gap:30px;padding:32px 0 44px}
   .steps,.two{grid-template-columns:1fr}
   .games{grid-template-columns:1fr 1fr}
+  .mani{grid-template-columns:1fr;gap:26px}.mani .cover{max-width:220px}
 }
 @media (max-width:460px){
   body{font-size:16px}
@@ -95,6 +106,7 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
   .btn{font-size:19px;padding:13px 20px 13px 16px;width:100%;justify-content:center}
   .games{grid-template-columns:1fr}
   .brand span{display:none}
+  .mani .other{display:block;margin:14px 0 0}
 }
 </style>
 </head>
@@ -123,6 +135,15 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
 </header>
 
 <main>
+  <section class="film">
+    <div class="wrap">
+      <div class="eyebrow" data-t="e0">Watch</div>
+      <h2 data-t="h2v">Lion Eyes in a minute and a half</h2>
+      <p class="sub" data-t="vsub">What playing with the eyes looks like, from the first look to a real choice.</p>
+      <video id="promo" controls playsinline preload="metadata" poster="assets/promo-poster.jpg" src="assets/promo-en.mp4" data-src-he="assets/promo-he.mp4" width="1920" height="1080"></video>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="eyebrow" data-t="e1">Getting started</div>
@@ -160,6 +181,22 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
   </section>
 
   <section>
+    <div class="wrap mani">
+      <a class="cover" href="assets/Lion-Eyes-Manifest.pdf" data-href-he="assets/Lion-Eyes-Manifest-he.pdf" target="_blank" rel="noopener"><img src="assets/manifest-en.jpg" data-src-he="assets/manifest-he.jpg" width="453" height="640" alt="" loading="lazy"></a>
+      <div>
+        <div class="eyebrow" data-t="e5">Our manifest</div>
+        <h2 data-t="h2m">What we believe</h2>
+        <p data-t="mp">Every child is a communicator. Joy is the engine. Aiming never fails, and choices really count. Our manifest sets out the principles behind every game in Lion Eyes, and the research they stand on.</p>
+        <a class="btn" href="assets/Lion-Eyes-Manifest.pdf" data-href-he="assets/Lion-Eyes-Manifest-he.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-t="mbtn">Read the manifest (PDF)</span>
+        </a>
+        <a class="other" href="assets/Lion-Eyes-Manifest-he.pdf" data-href-he="assets/Lion-Eyes-Manifest.pdf" target="_blank" rel="noopener" data-t="mother">המניפסט בעברית</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
     <div class="wrap two">
       <div>
         <div class="eyebrow" data-t="e3">What you get</div>
@@ -234,6 +271,9 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
     q3: 'איך מתעדכנים?', a3: 'בכל פעם שהיא נפתחת, האפליקציה בודקת אם יש גרסה חדשה. כשיש, היא שואלת: לעדכן עכשיו, או אחר כך (ואז היא מותקנת כשהאפליקציה נסגרת). אף פעם לא באמצע משחק. ההגדרות, התמונות וההקלטות נשמרות.',
     q6: 'מה חינמי?', a6: '25 משחקים חינמיים בכל מחשב, תמיד: כל המשחקים החושיים הרגועים ומשחק אחד לכל מיומנות, לשחקן אחד. הגרסה המלאה מוסיפה את כל 47 המשחקים (הרפתקאות, משחקים עם תמונות המשפחה, החגים, ספורט ועוד), את המאמן החכם, כמה שחקנים והתמונות שלכם במשחק ״אני בוחר!״. אפשר לנסות אותה בחינם 6 חודשים, או להזין שובר.',
     q7: 'נשלח משהו על הילד?', a7: 'לא. התמונות, ההקלטות, ההגדרות וההתקדמות נשארות במחשב. אם תסכימו, האפליקציה משתפת מספרי שימוש אנונימיים (באילו משחקים משחקים, כמה פעמים וכמה זמן) רק כדי לשפר את עיני אריה, ואפשר לכבות את זה בכל רגע.',
+    e0: 'צפו', h2v: 'עיני אריה בדקה וחצי', vsub: 'איך נראה משחק בעיניים, מהמבט הראשון ועד בחירה אמיתית.',
+    e5: 'המניפסט שלנו', h2m: 'במה אנחנו מאמינים', mp: 'כל ילד וילדה יכולים לתקשר. השמחה היא המנוע. אין כישלון, והבחירה אמיתית. המניפסט שלנו מציג את העקרונות שמאחורי כל משחק בעיני אריה, ואת המחקר שעליו הם נשענים.',
+    mbtn: 'לקריאת המניפסט (PDF)', mother: '<bdi dir="ltr">The manifest in English</bdi>',
     q4: 'אפשר להפעיל מ-Grid 3?', a4: 'כן. ב-Grid 3 בוחרים "הפעל תוכנה" ואת עיני אריה. ההתקנה גם שמה תמונת סמל בתיקיית התמונות, בשביל התא.',
     q5: 'ההורדה לא התחילה', a5: 'יש דפדפנים ששואלים לפני ששומרים קובץ תוכנה. מחפשים את ההורדה בראש הדפדפן או בתחתיתו ובוחרים "שמור".',
     h2e: 'מוכנים למבט הראשון?',
@@ -267,6 +307,13 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
     var he = lang === 'he', T = he ? HE : EN;
     document.documentElement.lang = lang; document.documentElement.dir = he ? 'rtl' : 'ltr'; document.title = title[lang];
     nodes.forEach(function (n) { if (T[n.dataset.t] != null) n.innerHTML = T[n.dataset.t]; });
+    // the language's own video (its subtitles are in the picture) and manifest
+    document.querySelectorAll('[data-href-he]').forEach(function (a) { if (!a.dataset.hrefEn) a.dataset.hrefEn = a.getAttribute('href'); a.setAttribute('href', he ? a.dataset.hrefHe : a.dataset.hrefEn); });
+    document.querySelectorAll('[data-src-he]').forEach(function (m) {
+      if (!m.dataset.srcEn) m.dataset.srcEn = m.getAttribute('src');
+      var want = he ? m.dataset.srcHe : m.dataset.srcEn; if (m.getAttribute('src') === want) return;
+      if (m.tagName === 'VIDEO') { m.pause(); m.setAttribute('src', want); m.load(); } else m.setAttribute('src', want);
+    });
     document.getElementById('b-en').setAttribute('aria-pressed', !he); document.getElementById('b-he').setAttribute('aria-pressed', he);
     meta(lang);
     try { localStorage.setItem('lionEyes.lang', lang); } catch (e) {}
