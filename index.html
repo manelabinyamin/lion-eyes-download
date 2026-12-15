@@ -92,6 +92,10 @@ code{font:700 15px ui-monospace,Consolas,monospace;background:#fff;border:1px so
 .mani .other{display:inline-block;margin-inline-start:16px;margin-top:12px;font-weight:700;color:var(--soft)}
 .end{background:var(--night);color:#fff;text-align:center}
 .end h2{margin-bottom:22px}
+.contact{margin:34px auto 0;max-width:34em;color:#d9d5ff;font-size:18px;line-height:1.6}
+.contact b{color:#fff}
+.contact a{color:#fff;font-weight:800;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.35);white-space:nowrap}
+.contact a:hover{border-color:#fff}
 footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;text-align:center}
 
 @media (max-width:860px){
@@ -233,6 +237,8 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span data-t="btn">Download for Windows</span>
       </a>
+      <p class="contact"><span data-t="ct">Questions, a voucher, or a story to share? We would love to hear from you.</span><br>
+        <b data-t="ctn">Hilit Manela</b> · <a href="tel:+972528014883"><bdi dir="ltr">052-801-4883</bdi></a> · <a href="https://wa.me/972528014883" data-t="ctw">WhatsApp</a></p>
     </div>
   </section>
 </main>
@@ -277,6 +283,7 @@ footer{background:var(--night);color:#8f8ac0;font-size:14px;padding:0 0 30px;tex
     q4: 'אפשר להפעיל מ-Grid 3?', a4: 'כן. ב-Grid 3 בוחרים "הפעל תוכנה" ואת עיני אריה. ההתקנה גם שמה תמונת סמל בתיקיית התמונות, בשביל התא.',
     q5: 'ההורדה לא התחילה', a5: 'יש דפדפנים ששואלים לפני ששומרים קובץ תוכנה. מחפשים את ההורדה בראש הדפדפן או בתחתיתו ובוחרים "שמור".',
     h2e: 'מוכנים למבט הראשון?',
+    ct: 'שאלות, שובר, או סיפור לשתף? נשמח לשמוע מכם.', ctn: 'הילית מנלה', ctw: 'וואטסאפ',
     foot: 'את עיני אריה יצרה משפחת מנלה בשביל בננו לביא, ובשביל כל ילד כמוהו.'
   };
   var EN = {}, nodes = document.querySelectorAll('[data-t]');
