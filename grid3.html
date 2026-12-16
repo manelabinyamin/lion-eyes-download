@@ -45,7 +45,7 @@ ol.sub li{counter-increment:u;background:var(--mist);border-radius:14px;padding:
 ol.sub li::before{content:counter(s) "." counter(u);position:absolute;inset-inline-start:14px;top:12px;font:800 16px var(--display);color:var(--amber)}
 .path{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .path b{background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:1px 9px;font-weight:800;color:var(--ink)}
-.path i{font-style:normal;color:var(--soft)}
+.path i{display:inline-block;width:9px;height:9px;margin:0 4px;border:solid var(--soft);border-width:2.5px 2.5px 0 0;transform:rotate(45deg)} /* a drawn arrow: a character arrow can be flipped by the browser in Hebrew */
 kbd{font:800 15px var(--body);background:#fff;border:1.5px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:0 7px}
 .tip{border-inline-start:4px solid var(--green);background:#eef8f2;border-radius:10px;padding:10px 14px;margin-top:10px;color:var(--ink)}
 .done{background:var(--night);color:#fff;border-radius:20px;padding:24px 26px;margin-top:36px}
@@ -87,11 +87,11 @@ footer a{color:#d9d5ff;font-weight:800;text-decoration:none}
       <li><h2 data-t="t5">Set up the cell</h2>
         <ol class="sub">
           <li><span data-t="u1">Make the cell open an activity:</span><br>
-            <span class="path" data-t="u1p"><b>Jump to</b><i>›</i><b>Next</b><i>›</i><b>Activity grid</b></span></li>
+            <span class="path" data-t="u1p"><b>Jump to</b><i></i><b>Next</b><i></i><b>Activity grid</b></span></li>
           <li><span data-t="u2">In the window on the right, add the command that starts a program, and find Lion Eyes on the desktop:</span><br>
-            <span class="path" data-t="u2p"><b>Start program</b><i>›</i><b>Next</b><i>›</i><b>Browse</b><i>›</i><b>Desktop</b><i>›</i><b dir="ltr">Lion Eyes</b></span></li>
+            <span class="path" data-t="u2p"><b>Start program</b><i></i><b>Next</b><i></i><b>Browse</b><i></i><b>Desktop</b><i></i><b dir="ltr">Lion Eyes</b></span></li>
           <li><span data-t="u3">Give the cell the Lion Eyes picture. At the top, choose:</span><br>
-            <span class="path" data-t="u3p"><b>Find picture</b><i>›</i><b>Picture file</b></span><br>
+            <span class="path" data-t="u3p"><b>Find picture</b><i></i><b>Picture file</b></span><br>
             <span data-t="u3b">Then choose <b>Lion Eyes icon</b> in the Pictures folder.</span>
             <div class="tip" data-t="u3t">Can't find the picture? Open Lion Eyes, and at the bottom of the games page press <b>Save the icon (for Grid 3)…</b> Save it somewhere easy to find, then choose it here.</div></li>
         </ol>
@@ -124,12 +124,12 @@ footer a{color:#d9d5ff;font-weight:800;text-decoration:none}
     t4: 'בוחרים תא', p4: 'לוחצים לחיצה כפולה על תא ריק, וההגדרות שלו נפתחות.',
     t5: 'מגדירים את התא',
     u1: 'קובעים שהתא יפתח פעילות:',
-    u1p: '<b>עבור ל</b><i>‹</i><b>הבא</b><i>‹</i><b>לוח פעילות</b>',
+    u1p: '<b>עבור ל</b><i></i><b>הבא</b><i></i><b>לוח פעילות</b>',
     u2: 'בחלון מימין מוסיפים את הפקודה שמפעילה תוכנה, ומוצאים את עיני אריה בשולחן העבודה:',
     t5t: 'לא מוצאים פקודה? מקלידים את השם שלה בחלון החיפוש הקטן.',
-    u2p: '<b>הפעלת תוכנית</b><i>‹</i><b>הבא</b><i>‹</i><b>עיון</b><i>‹</i><b>שולחן עבודה</b><i>‹</i><b dir="ltr">Lion Eyes</b>',
+    u2p: '<b>הפעלת תוכנית</b><i></i><b>הבא</b><i></i><b>עיון</b><i></i><b>שולחן עבודה</b><i></i><b dir="ltr">Lion Eyes</b>',
     u3: 'נותנים לתא את התמונה של עיני אריה. למעלה בוחרים:',
-    u3p: '<b>מציאת תמונה</b><i>‹</i><b>קובץ תמונה</b>',
+    u3p: '<b>מציאת תמונה</b><i></i><b>קובץ תמונה</b>',
     u3b: 'ואז בוחרים את <b dir="ltr">Lion Eyes icon</b> בתיקיית התמונות.',
     u3t: 'לא מוצאים את התמונה? פותחים את עיני אריה, ובתחתית דף המשחקים לוחצים <b>שמירת הסמל (בשביל Grid 3)…</b> שומרים אותה במקום שקל למצוא, ובוחרים אותה כאן.',
     t6: 'שומרים ומנסים', p6: 'יוצאים מהעריכה (לוחצים שוב <kbd>F11</kbd>) ושומרים את הלוח. עכשיו מביטים בתא החדש: עיני אריה נפתחת.',
